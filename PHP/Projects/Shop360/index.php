@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="assets/images/Logo Icon Light.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="assets/Bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="assets/images/Logo Dark.png" alt="" width="70">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#">Clothings</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Explore All</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO. d-flex justify-content-center.... to vertically horizontally center items -->
+    <div class="d-flex align-items-center vh-100" style="background-color: #e9ffec;">
+        <div class="container">
+            <div><h1><strong>Shop360 Nigeria</strong></h1></div>
+            <div><h4>...Elevating your style</4></div>
+            <div class="col-md-6"><p>Welcome to Shop360 Nigeria, your all-in-one destination for unparalleled shopping experiences. Elevate your style, enhance your home, and enrich your life – all in one place. Start your journey with us today.</p></div>
+            <div><a href="" class="btn btn-success">Shop now</a></div>
+        </div>
+    </div>
+    
+
+    <!-- SCRIPT FILE FOR NAVBAR -->
+    <script src="assets/Bootstrap/js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
+</body>
+</html>
